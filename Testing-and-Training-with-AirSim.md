@@ -1,4 +1,4 @@
-This document describes how to get started using Redtail, AirSim, and Ardupilot together for navigation testing and data collection.  AirSim is a plugin for Unreal Engine 4 designed for AI training, that uses the high-end graphical capabilities in the Unreal Engine to provide photorealistic environments suited for robotics training. It is recommended to run UE4 on a Windows machine at this time for best performance.  AirSim also provides a Python and C++ api that is used to interact with the vehicles, or other actors in the UE4 simulations.  The airsim_ros node uses the Python API to connect AirSim to RedTail and Ardurover through ROS.  It should be run on the same device as Redtail.
+This document describes how to get started using Redtail, AirSim, and Ardupilot together for navigation testing and data collection.  AirSim is a plugin for Unreal Engine 4 designed for AI training, that uses the high-end graphical capabilities in the Unreal Engine to provide photorealistic environments suited for robotics training. It is recommended to run the UE4 environments on a Windows machine at this time for best performance.  AirSim also provides a Python and C++ api that is used to interact with the vehicles, or other actors in the UE4 simulations.  The airsim_ros node uses the Python API to connect AirSim to RedTail and Ardurover through ROS.  It should be run on the same device as Redtail.
 
 # Prerequisites
 
@@ -41,7 +41,8 @@ This document describes how to get started using Redtail, AirSim, and Ardupilot 
    sure airsim_ros packages are found by ROS.
 
 #Configuration
-1. AirSim has a settings file needs to be configured.
+1. AirSim has a settings file needs to be configured. The important settings for Redtail are to change the image
+  resolution to match what Redtail is expecting, and to configure the IP address AirSim will be listening to.
 
 
 #
